@@ -2,7 +2,7 @@
 
 I'm a full-stack product engineer from Samundri, Pakistan. For six years I've built web, mobile and desktop apps and the services behind them.
 
-[Portfolio and case studies](https://mehfooz-ur-rehman.web.app/#work) · [LinkedIn](https://www.linkedin.com/in/mehfoozurrehman786/) · [Email me](mailto:mehfoozijaz786@gmail.com)
+[Portfolio and case studies](https://mehfooz-ur-rehman.web.app/#work) · [LinkedIn](https://www.linkedin.com/in/mehfoozurrehman786/) · [Hire me on Contra](https://contra.com/mehfoozurrehman/about) · [Email me](mailto:mehfoozijaz786@gmail.com)
 
 ## What I can build for you
 
