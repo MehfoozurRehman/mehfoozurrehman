@@ -10,7 +10,10 @@ I'm a full-stack product engineer from Samundri, Pakistan. For six years I've bu
 - **Web, mobile and desktop apps:** from the interface through the API and data model.
 - **Integrations and automation:** connect the systems people already use, so they don't have to move information by hand.
 
-AI is part of how I work. I used it to help turn personal photos and memories into my [illustrated portfolio](https://mehfooz-ur-rehman.web.app/#journey). I'm also exploring how an AI assistant could help merchants take orders over WhatsApp, an [idea in development](https://mehfooz-ur-rehman.web.app/#next).
+## Applied AI
+
+- [Karobari](https://github.com/MehfoozurRehman/karobari) is an ordering platform I'm building for restaurants, with AI-assisted storefront setup and menu import. It's in development.
+- [WhatsApp Issue Bridge](https://github.com/MehfoozurRehman/whatsapp-issue-bridge) is a local demo that uses Gemini to help turn selected WhatsApp reports into GitHub issues.
 
 ## Selected work
 
